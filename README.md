@@ -11,7 +11,10 @@ Live at **https://oltimyrtaj.github.io**
 
       curl "https://api.indexnow.org/indexnow?url=https://oltimyrtaj.github.io/&key=43fe8fabe68c078b5ddc21ab5a9f193b"
 
-- Google does not use IndexNow. Request indexing in Google Search Console instead.
+- Google does not use IndexNow. Request indexing in Google Search Console instead
+  (https://search.google.com/search-console, property `https://oltimyrtaj.github.io/`).
+- The `google-site-verification` tag in the `<head>` of `index.html` proves ownership of
+  the site to Search Console. Keep it there, or the property loses its verification.
 
 Five pages (About, Research, Gallery, Community, CV) in plain HTML and CSS. There is no
 build step, so GitHub Pages serves the files exactly as they are.
