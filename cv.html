@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>CV | Olti Myrtaj</title>
-<meta name="description" content="Curriculum vitae of Olti Myrtaj, PhD candidate in Physics and Astronomy at UC Irvine.">
+<title>Curriculum Vitae | Olti Myrtaj</title>
+<meta name="author" content="Olti Myrtaj">
+<meta name="description" content="CV of Olti Myrtaj, astrophysics PhD candidate at UC Irvine: publications, research, computing methods, and quantitative finance and data science projects.">
 <link rel="canonical" href="https://oltimyrtaj.github.io/cv.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Olti Myrtaj">
-<meta property="og:title" content="CV | Olti Myrtaj">
-<meta property="og:description" content="Curriculum vitae of Olti Myrtaj, PhD candidate in Physics and Astronomy at UC Irvine.">
+<meta property="og:title" content="Curriculum Vitae | Olti Myrtaj">
+<meta property="og:description" content="CV of Olti Myrtaj, astrophysics PhD candidate at UC Irvine: publications, research, computing methods, and quantitative finance and data science projects.">
 <meta property="og:url" content="https://oltimyrtaj.github.io/cv.html">
 <meta property="og:image" content="https://oltimyrtaj.github.io/images/three-phases.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -40,7 +41,7 @@
   <header class="page-head cv-head">
     <div>
       <h1>Curriculum vitae</h1>
-      <p class="updated">Updated October 2026</p>
+      <p class="updated">Updated December 2026</p>
     </div>
     <div class="cv-actions">
       <a class="button" href="files/Myrtaj_CV.pdf" data-check-file>
@@ -84,7 +85,7 @@
       <h2 id="cv-pubs">Publications</h2>
       <ol class="pubs">
         <li>
-          <p><strong>Myrtaj, O.</strong>, Bullock, J. S., Boylan-Kolchin, M., Chandra, V., Faucher-Giguère, C.-A., Feldmann, R., Gandhi, P. J., Mercado, F. J., Moreno, J., Stern, J., Wetzel, A., and Xia, L. Y. 2026, <em>From protogalaxy through thick and thin: Why did the Milky Way evolve in three kinematic phases?</em>, MNRAS, accepted, <a href="https://arxiv.org/abs/2605.22806">arXiv:2605.22806</a></p>
+          <p><strong>Myrtaj, O.</strong>, Bullock, J. S., Boylan-Kolchin, M., Chandra, V., Faucher-Giguère, C.-A., Feldmann, R., Gandhi, P. J., Mercado, F. J., Moreno, J., Stern, J., Wetzel, A., and Xia, L. Y. 2026, <em>From protogalaxy through thick and thin: Why did the Milky Way evolve in three kinematic phases?</em>, MNRAS, 553, stag1902, <a href="https://doi.org/10.1093/mnras/stag1902">doi:10.1093/mnras/stag1902</a>, <a href="https://arxiv.org/abs/2605.22806">arXiv:2605.22806</a></p>
         </li>
         <li>
           <p>Mercado, F. J., Giraud Calderon, B. A., Moreno, J., Wheeler, C., Benavides, J. A., Gandhi, P. J., Smith, T., <strong>Myrtaj, O.</strong>, and Feldmann, R. 2026, <em>Effects of Environment on the Star Formation Histories and Shapes of Simulated Galaxies</em>, submitted to ApJ, <a href="https://arxiv.org/abs/2611.17427">arXiv:2611.17427</a></p>
@@ -116,6 +117,32 @@
         <li>
           <span><strong>Undergraduate research</strong>, Virginia Tech, with Ian Shoemaker</span>
           <span class="detail">Particle physics theory</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-section" aria-labelledby="cv-methods">
+      <h2 id="cv-methods">Computing and methods</h2>
+      <ul class="plain-list">
+        <li>
+          <span><strong>Programming and tools</strong></span>
+          <span class="detail">Python (NumPy, SciPy, pandas, h5py, Astropy, scikit-learn, Matplotlib), Mathematica, Bash, and Git</span>
+        </li>
+        <li>
+          <span><strong>High-performance computing</strong></span>
+          <span class="detail">Designed, built, and maintain a Python and HDF5 pipeline that reduces GIZMO simulation snapshots in parallel on UC Irvine&rsquo;s HPC3 cluster with Slurm</span>
+        </li>
+        <li>
+          <span><strong>Statistics and machine learning</strong></span>
+          <span class="detail">Regression, principal component analysis, Monte Carlo simulation, bootstrap confidence intervals, time-series models, random forests, and Gaussian mixture models</span>
+        </li>
+        <li>
+          <span><strong>Simulation analysis</strong></span>
+          <span class="detail">FIRE-2 cosmological zoom-in simulations (Latte and ELVIS), FIREbox, and MassiveFIRE. GIZMO snapshots, Rockstar halo catalogs, and mock ALMA [C II] and JWST NIRCam observations.</span>
+        </li>
+        <li>
+          <span><strong>Galactic dynamics and gas physics</strong></span>
+          <span class="detail">Orbital circularity, angular momentum, and gas and stellar kinematics. Circumgalactic gas thermodynamics, potential multipoles, tidal tensors, and gravitational torques.</span>
         </li>
       </ul>
     </section>
@@ -287,10 +314,37 @@
       </ol>
     </section>
 
+    <section class="cv-section" aria-labelledby="cv-quant">
+      <h2 id="cv-quant">Quantitative finance and data science</h2>
+      <ol class="dated">
+        <li>
+          <span class="when">2026</span>
+          <div class="what">
+            <p><strong>Hedging an agency MBS fund as its interest-rate exposure changes</strong>, Erdős Institute, Quantitative Methods in Finance course</p>
+            <p class="detail">Used the 30-year mortgage rate to size a Treasury ETF hedge for an agency mortgage-backed securities fund. In a historical backtest over 2018–2025 with trading and borrowing costs, the hedge cut the fund&rsquo;s annualized volatility by about half, from 5.07% to 2.50%. Evaluated it further with block-bootstrap confidence intervals and 2,000 simulated one-year paths per market environment. <a href="https://github.com/oltimyrtaj/MBS_hedging_project">Code and report on GitHub</a>.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2025</span>
+          <div class="what">
+            <p><strong>Hedging interest-rate risk in a U.S. Treasury bond portfolio</strong>, Erdős Institute, quantitative finance program</p>
+            <p class="detail">Built yield curves from FRED data, priced the bonds, and computed DV01 and key-rate DV01s. Sized an ETF hedge by least-squares regression, then evaluated it on 2018–2025 market data and on Monte Carlo yield paths from a Vasicek model. <a href="https://github.com/oltimyrtaj/treasury_bonds_hedging">Code on GitHub</a>.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2025</span>
+          <div class="what">
+            <p><strong>Household energy consumption forecasting</strong>, team of five</p>
+            <p class="detail">Forecast half-hourly electricity use for London households with sequence-to-sequence LSTM models, compared against naive and seasonal ARIMA baselines. <a href="https://github.com/duantu/household_energy_consumption_forecasting">Code on GitHub</a>.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
     <section class="cv-section" aria-labelledby="cv-training">
       <h2 id="cv-training">Training</h2>
       <ol class="dated">
-        <li><span class="when">2025</span><div class="what"><p>Erdős Institute, Data Science and Deep Learning programs</p></div></li>
+        <li><span class="when">2025–2026</span><div class="what"><p>Erdős Institute programs in data science, deep learning, and quantitative finance</p></div></li>
         <li><span class="when">2024</span><div class="what"><p>Lick Observatory observing workshop</p></div></li>
       </ol>
     </section>

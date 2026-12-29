@@ -1,5 +1,18 @@
 # Olti Myrtaj: research website
 
+Live at **https://oltimyrtaj.github.io**
+
+## Search engines
+
+- `sitemap.xml` and `robots.txt` list the five pages. Update the `<lastmod>` dates in
+  `sitemap.xml` when a page changes.
+- `43fe8fabe68c078b5ddc21ab5a9f193b.txt` is the site's IndexNow key. After a change, this tells Bing and
+  the other IndexNow search engines to fetch the page again:
+
+      curl "https://api.indexnow.org/indexnow?url=https://oltimyrtaj.github.io/&key=43fe8fabe68c078b5ddc21ab5a9f193b"
+
+- Google does not use IndexNow. Request indexing in Google Search Console instead.
+
 Five pages (About, Research, Gallery, Community, CV) in plain HTML and CSS. There is no
 build step, so GitHub Pages serves the files exactly as they are.
 
